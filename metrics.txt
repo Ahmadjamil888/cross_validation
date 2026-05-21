@@ -1,0 +1,3 @@
+Best Model: Linear Regression
+R2 Score: 0.058683456729814565
+RMSE: 0.7971463603800141
